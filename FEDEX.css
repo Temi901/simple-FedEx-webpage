@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    border: none;
+}
+body{
+    background: url(IMAG.JPG);
+    background-repeat: no-repeat;
+    background-size: 100%;
+
+}
+.Top{
+    background: purple;
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+}
+.Top-left{
+font-size: 35px;
+}
+
+.Top-middle{
+    width: 800px;
+    color: aliceblue; 
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    font-size: 25px;
+}
+.shi{
+   display:none;
+   position: absolute;
+}
+.Ship:hover .shi{
+    display: block;
+    font-size: 18px;
+    margin-left: -50px;
+    cursor: pointer;
+}
+.TR-D{
+    display: none;
+    position: absolute;
+}
+.TRf:hover .TR-D{
+    display: block;
+    font-size: 18px;
+    margin-left: -50px;
+    cursor: pointer;
+}
+.sup{
+    display:none;
+   
+}
+.SUPP:hover .sup{
+    display: block;
+    font-size: 18px;
+    margin-left: -50px;
+    cursor: pointer;
+}
+.Top-left .Fed{
+    color: white;
+}
+.Top-left .Ex{
+    color: orange;
+    margin-left:-15px;
+}
+.Top-Right{
+    font-size:25px;
+}
+
+.Main-First{
+    width: 100%;
+    font-size: 80px;
+    text-align: center;
+    margin-top: 50px;
+    color: aliceblue;
+    font-family:  sans-serif;
+}
+.Main-sec{
+    position: absolute;
+    left: 12%;
+    display: flex;
+    margin-top: 20px;
+}
+.Main-sec div{
+    display: flex;
+    list-style: none;
+    border: 1px solid black;
+    width: 300px;
+    height: 200px;
+    text-align: center;
+    display: grid;
+}
+
+.Main-sec i{
+    text-align: center;
+    font-size: 75px;
+}
+
+.Main-sec-one{
+    font-size: 51px;
+    background: blueviolet;
+    justify-content: center;   
+}
+.Main-sec-two{
+    font-size: 70px;
+    background: purple;
+    color: aliceblue;
+    justify-content: center;
+}
+.Main-sec-third{
+    font-size: 50px;
+    background: rgb(6, 252, 88);
+    justify-content: center;
+}
+.Main-Third{
+    margin-top: 300px;
+    position: absolute;
+    left: 30%;
+    display: flex;
+}
+.Main-Third span{
+    display: flex;
+    list-style: none;
+    border: 1px solid black;
+}
+.tr{
+    width:400px;
+    height:40px;
+    background: rgb(247, 243, 243);
+    color: black;
+    cursor:pointer;
+    font-size: 25px;
+    justify-content: center;
+}
+.tr:hover{
+    background-color: rgb(6, 253, 171);
+    color: rgb(249, 252, 250);
+}
+.Trac{
+     background: orange;
+     height:40px;
+     width: 100px;
+     cursor: pointer;
+     color: white;
+     font-size: 25px;
+     justify-content: center;
+}
+.Trac:hover{
+    background-color: aqua;
+    color: black;
+  
+}
+.main-Forth{
+    margin-top: 350px;
+    text-align: center;
+   font-size: 20px;
+   font-family: Verdana, Tahoma, sans-serif;
+   color: antiquewhite;
+}
+
